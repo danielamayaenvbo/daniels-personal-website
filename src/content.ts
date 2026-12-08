@@ -17,48 +17,47 @@ type Project = {
 
 export const profile = {
   name: 'Daniel Amayaenvbo',
-  email: 'doa29@drexel.edu',
+  email: 'danoa.dev@gmail.com',
   github: 'https://github.com/danielamayaenvbo',
   linkedin: 'https://www.linkedin.com/in/amayaenvbo',
 }
 
 export const highlights = [
-  { value: '4th year', label: 'SWE + AI/ML double major at Drexel' },
+  { value: '27', label: 'MCP tools shipped for LLM agents at Bentley' },
+  { value: '30%', label: 'Revenue lift from ML pricing at Starr Transit' },
   { value: '89%', label: 'mAP on campus-safety detection' },
-  { value: '30%', label: 'Revenue lift supported at Starr Transit' },
 ]
 
 export const experience: Experience[] = [
   {
     company: 'Bentley Systems',
-    role: 'Software Engineering Co-op',
-    period: '2025',
-    location: 'Exton, PA',
+    role: 'Software Engineer Co-op · OpenFlows AI Copilot Team',
+    period: 'Mar 2026 — Sep 2026',
+    location: 'Philadelphia, PA',
     highlights: [
-      'Built MCP integrations and copilot features for engineering workflows.',
-      'Contributed C# unit-test suites for production code paths.',
-      'Helped reduce a multi-step engineering workflow to a single copilot interaction.',
+      'Built 27 Model Context Protocol (MCP) tools giving LLM agents a reliable interface to query and act on engineering application data in a production C#/TypeScript codebase.',
+      'Designed context-aware agentic workflows that cut hydraulic model setup from ~12 manual steps to a single prompt and automated multi-scenario analysis.',
+      'Shipped AI copilot features for the OpenFlows platform in TypeScript and C#, from design through code review to release.',
     ],
   },
   {
-    company: 'Starr Transit',
-    role: 'Software Engineering Intern',
-    period: '2024',
-    location: 'Philadelphia, PA',
+    company: 'Starr Transit Inc.',
+    role: 'Software Engineer Co-op · Starr AI Team',
+    period: 'Mar 2025 — Sep 2025',
+    location: 'Mercerville, NJ',
     highlights: [
-      'Built a low-latency Python REST API for ML-powered pricing.',
-      'Developed a real-time Node.js regression service for ETA prediction.',
-      'Supported production systems associated with a 30% revenue lift.',
+      'Built a Python ML pricing engine behind a low-latency REST API; backtests showed a 30% corridor revenue lift.',
+      'Trained a regression model on traffic, stop density, and historical data to predict arrival times, reducing missed ETAs by ~30% via a real-time Node.js service.',
     ],
   },
   {
     company: 'Drexel University',
-    role: 'Computer Science Teaching Assistant',
-    period: '2024 — Present',
+    role: 'Teaching Assistant · CS 265 (Advanced C) & CS 180 (Intro to AI)',
+    period: 'Sep 2025 — Present',
     location: 'Philadelphia, PA',
     highlights: [
-      'Supported students learning C systems programming, pointers, and manual memory management.',
-      'Led technical problem-solving sessions focused on fundamentals and debugging.',
+      'Teach 80+ students weekly in labs and office hours on systems-level C: pointers, manual memory management, and debugging.',
+      'Lead AI lab sections, including a hands-on Q-learning reinforcement learning lab.',
     ],
   },
 ]
@@ -92,6 +91,15 @@ export const projects: Project[] = [
     linkLabel: 'View repository',
   },
   {
+    name: 'SnapGuard',
+    status: 'Data protection',
+    summary:
+      'Ransomware detection for backup snapshots: a Go scanner flags signs of ransomware encryption and feeds a Python analysis pipeline, with stages that scale and fail independently.',
+    technologies: ['Go', 'Python'],
+    href: 'https://github.com/danielamayaenvbo/snapguard',
+    linkLabel: 'View repository',
+  },
+  {
     name: 'Campus Safety CV Pipeline',
     status: 'Computer vision',
     summary:
@@ -105,14 +113,14 @@ export const projects: Project[] = [
 export const skills = [
   {
     label: 'Languages',
-    items: ['C#', 'Python', 'TypeScript', 'C++', 'C', 'SQL', 'Bash'],
+    items: ['C#', 'Python', 'TypeScript', 'JavaScript', 'C++', 'C', 'Java', 'Go', 'SQL', 'Bash'],
   },
   {
     label: 'Systems & cloud',
-    items: ['Docker', 'AWS', 'PostgreSQL', 'REST', 'MCP', 'GitHub Actions'],
+    items: ['AWS', 'Docker', 'Linux', 'PostgreSQL', 'Node.js', 'REST', 'MCP', 'GitHub Actions'],
   },
   {
     label: 'ML & evaluation',
-    items: ['PyTorch', 'TensorFlow', 'MLflow', 'OpenCV', 'LangChain'],
+    items: ['PyTorch', 'TensorFlow', 'scikit-learn', 'MLflow', 'OpenCV', 'LangChain', 'LLM evaluation'],
   },
 ]
